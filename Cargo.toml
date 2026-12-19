@@ -1,0 +1,16 @@
+[package]
+name = "seal-runtime"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Public zero-secret runtime SDK for executing compiled .seal AI model binaries."
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/tamperproofai/seal-rs"
+homepage = "https://tamperproof.io"
+documentation = "https://docs.rs/seal-runtime"
+keywords = ["ai-security", "inference", "onnx", "anti-tamper", "llm"]
+categories = ["api-bindings", "cryptography", "science"]
+
+[lib]
+name = "seal_runtime"
+path = "src/lib.rs"
