@@ -22,7 +22,7 @@ fn main() -> seal_runtime::Result<()> {
         return Ok(());
     }
 
-    // 2. Native shared-library RAII SDK mode (set SEAL_RUNTIME_LIB to libmodelshield.so/.dylib)
+    // 2. Native shared-library RAII SDK mode (set SEAL_RUNTIME_LIB to libseal.so/.dylib)
     let mut model = SealModel::builder(seal_path).accel(Accel::Auto).open()?;
     let gen = model.generate(&[1, 5, 9, 13], 6, 5)?;
     let tel = model.telemetry()?;

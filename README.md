@@ -17,7 +17,7 @@ seal-runtime = { git = "https://github.com/tamperproofai/seal-rs" }
 
 ## Usage
 
-### Shared Library SDK (`libmodelshield.so` / `libmodelshield.dylib`)
+### Shared Library SDK (`libseal.so` / `libseal.dylib`)
 
 ```rust
 use seal_runtime::{Accel, SealModel};

@@ -8,7 +8,7 @@ pub type Result<T> = std::result::Result<T, SealError>;
 pub enum SealError {
     /// Filesystem or path resolution error.
     Io(std::io::Error),
-    /// Native shared library (`libmodelshield.dylib` / `libmodelshield.so`) could not be loaded.
+    /// Native shared library (`libseal.dylib` / `libseal.so`) could not be loaded.
     LibraryLoad(String),
     /// Required public C ABI symbol was missing from the runtime shared library.
     MissingSymbol(&'static str),

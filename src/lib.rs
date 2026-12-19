@@ -5,7 +5,7 @@
 //!
 //! This crate contains **zero** compiler code, **zero** model transform parameters, and **zero**
 //! private signing keys. It provides safe, idiomatic RAII bindings over the public native runtime
-//! shared library (`libmodelshield.dylib` / `libmodelshield.so`) as well as a standalone
+//! shared library (`libseal.dylib` / `libseal.so`) as well as a standalone
 //! [`SealCliRunner`] wrapper for self-contained `seal_cli` executables.
 //!
 //! ## Quick Start
@@ -80,7 +80,7 @@ impl SealOpenBuilder {
         self
     }
 
-    /// Overrides discovery of the native runtime shared library (`libmodelshield.so` / `.dylib`).
+    /// Overrides discovery of the native runtime shared library (`libseal.so` / `.dylib`).
     pub fn library_path(mut self, path: impl AsRef<Path>) -> Self {
         self.lib_path = Some(path.as_ref().to_path_buf());
         self

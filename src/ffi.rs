@@ -74,15 +74,17 @@ fn default_lib_candidates() -> Vec<PathBuf> {
             }
         }
     }
-    let lib_name = if cfg!(target_os = "macos") {
-        "libmodelshield.dylib"
+    let lib_names: &[&str] = if cfg!(target_os = "macos") {
+        &["libseal.dylib", "libmodelshield.dylib"]
     } else if cfg!(target_os = "windows") {
-        "modelshield.dll"
+        &["seal.dll", "modelshield.dll"]
     } else {
-        "libmodelshield.so"
+        &["libseal.so", "libmodelshield.so"]
     };
-    out.push(PathBuf::from(lib_name));
-    out.push(PathBuf::from(format!("./{lib_name}")));
+    for lib_name in lib_names {
+        out.push(PathBuf::from(lib_name));
+        out.push(PathBuf::from(format!("./{lib_name}")));
+    }
     out
 }
 
